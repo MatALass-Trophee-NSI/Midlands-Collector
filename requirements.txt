@@ -1,0 +1,5 @@
+#bibliothèques Python utilisé 
+Pillow==10.2.0
+tkinter
+random
+os
